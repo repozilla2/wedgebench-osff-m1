@@ -6,6 +6,10 @@ This repository contains open-source deliverables for the Open Source Firmware F
 
 The focus is not only on issue discovery, but on producing reproducible verification artifacts that preserve observable behavior across deterministic execution conditions.
 
+**Try a firmware review without installing anything**
+
+[Compare your usual parser checks with a recorded WedgeBench run](https://github.com/repozilla2/wedgebench-osff-m1/issues/19). If you try it, tell us in the public issue whether you kept or changed a test. Please leave out private code, logs and team details.
+
 ---
 
 ## Project Goal
