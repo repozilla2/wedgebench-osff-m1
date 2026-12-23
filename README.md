@@ -1,14 +1,12 @@
-# wedgebench-osff-m1
+# WedgeBench — UART parser recovery and firmware regression testing
 
-Deterministic verification workflows and machine-checkable artifacts for embedded firmware behavior under malformed-input conditions.
+Can your parser recover after a bad frame? WedgeBench replays a fixed set of inputs against two example UART-style parsers and records crashes, detected stalls (wedges) and accepted frame counts.
 
-This repository contains open-source deliverables for the Open Source Firmware Foundation (OSFF) WedgeBench work and demonstrates reproducible verification workflows for parser recovery behavior under malformed inputs.
+In [one recorded run](https://github.com/repozilla2/wedgebench-osff-m1/blob/4e8d418116effb0ee28fabaaaec5b56d251efa7f/evidence/EP-20260511-m1-docker-local.json), neither parser crashed or showed a detected stall on `interlaced_valid_invalid`. One accepted all three valid frames. The other, which has intentional faults, accepted only one.
 
-The focus is not only on issue discovery, but on producing reproducible verification artifacts that preserve observable behavior across deterministic execution conditions.
+If you use fuzzing to find a failing input, a useful regression test also checks which valid frames get through afterward. This example measures counts. Your own tests can check payloads and order too.
 
-**Try a firmware review without installing anything**
-
-[Compare your usual parser checks with a recorded WedgeBench run](https://github.com/repozilla2/wedgebench-osff-m1/issues/19). If you try it, tell us in the public issue whether you kept or changed a test. Please leave out private code, logs and team details.
+[Try the parser recovery exercise without installing anything](https://github.com/repozilla2/wedgebench-osff-m1/issues/19)
 
 ---
 
