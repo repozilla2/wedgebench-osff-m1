@@ -8,6 +8,8 @@ If you use fuzzing to find a failing input, a useful regression test also checks
 
 [Try the parser recovery exercise without installing anything](https://github.com/repozilla2/wedgebench-osff-m1/issues/19)
 
+[Try the optional trace comparison pilot](examples/trace-pilot/README.md) with your own parser test harness. The local Python example checks event identity, order and delivery after malformed input.
+
 ---
 
 ## Project Goal
